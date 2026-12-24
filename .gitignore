@@ -64,6 +64,14 @@
 !kcyaml/dist/*.js
 # .gitignores/tsujo_kaiiki.gitignore
 !tsujo_kaiiki/
+# .gitignores/通常/3_hoppo.gitignore
+!tsujo_kaiiki/3_hoppo/
+!tsujo_kaiiki/3_hoppo/docs/
+!tsyujo_kaiiki/3_hoppo/assets/
+
+# 4-5
+!tsujo_kaiiki/3_hoppo/docs/3-5.md
+!tsujo_kaiiki/3_hoppo/assets/3-5.png
 # .gitignores/通常/4_seiho.gitignore
 !tsujo_kaiiki/4_seiho/
 !tsujo_kaiiki/4_seiho/docs/
